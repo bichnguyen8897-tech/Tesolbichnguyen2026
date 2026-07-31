@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teaching Videos · Bich Nguyen</title>
+<meta name="description" content="Four short teaching video clips from Bich Nguyen's ESL classroom, demonstrating a communicative approach to teaching grammar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,500;0,600;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="index.html"><small>Bich Nguyen</small>M.A. TESOL — Teaching Portfolio</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" id="nav-toggle-btn">
+      Menu
+    </button>
+    <nav class="site-nav" id="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">CV / Résumé</a></li>
+        <li><a href="philosophy.html">Teaching Philosophy</a></li>
+        <li><a href="syllabi.html">Syllabi</a></li>
+        <li><a href="lesson-plans.html">Lesson Plans</a></li>
+        <li><a href="materials.html">Materials & Curriculum</a></li>
+        <li><a href="assessment.html">Assessment</a></li>
+        <li><a href="feedback.html">Student Feedback</a></li>
+        <li><a href="videos.html" aria-current="page">Teaching Videos</a></li>
+        <li><a href="research.html">Academic Research</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="section section--tight">
+  <div class="wrap prose">
+    <p class="eyebrow">Evidence of Practice</p>
+    <h1>Teaching Videos</h1>
+    <p>Four short clips from a Novice-Mid&ndash;Novice-High community ESL
+    class, using a communicative approach to teach adjectives &mdash; from
+    introducing the grammar point through to guided practice activities. No
+    students appear in any of these clips.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="video-grid">
+      <div class="video-card">
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/hhsRK2-dEvM" title="Short Clip 3: Introducing Adjectives" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-card-body">
+          <h3>Introducing Adjectives</h3>
+          <p>Communicative introduction and presentation of adjectives.</p>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/mbFjHHzcHOg" title="Reviewing Adjectives Through Games" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-card-body">
+          <h3>Reviewing Through Games</h3>
+          <p>Reviewing the previous lesson's grammar point through communicative games.</p>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/3TR10IRv7Yc" title="Instructions for Controlled Practice" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-card-body">
+          <h3>Instructions for Controlled Practice</h3>
+          <p>Giving clear instructions for a controlled grammar practice activity.</p>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/tiL6Zxiq8DI" title="Communicative Practice Activities" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-card-body">
+          <h3>Communicative Practice Activities</h3>
+          <p>Guided communicative activities putting the grammar point into practice.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:bichnguyen8897@gmail.com">bichnguyen8897@gmail.com</a></p>
+        <p>Phone: <a href="tel:+18014943370">(801) 494-3370</a></p>
+      </div>
+      <div>
+        <h2>Portfolio</h2>
+        <ul>
+          <li><a href="about.html">CV / Résumé</a></li>
+          <li><a href="philosophy.html">Teaching Philosophy</a></li>
+          <li><a href="research.html">Academic Research</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>A note on privacy</h2>
+        <p>I've kept student names, faces, and individual student work off
+        this site. If you'd like to see a full document or discuss anything
+        further, just <a href="mailto:bichnguyen8897@gmail.com">reach out</a>.</p>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 Bich Nguyen. Site content reflects the author's own original teaching materials, curricula, and research.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('nav-toggle-btn');
+    var nav = document.getElementById('primary-nav');
+    if (!btn || !nav) return;
+    btn.addEventListener('click', function () {
+      var isOpen = nav.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    // Reset nav state on resize back to desktop width so it doesn't stay hidden
+    var mq = window.matchMedia('(min-width: 781px)');
+    mq.addEventListener('change', function (e) {
+      if (e.matches) {
+        nav.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  })();
+</script>
+</body>
+</html>
